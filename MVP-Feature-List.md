@@ -17,6 +17,7 @@
 
 # Message Board
 * Logged in users can create a message board
+* Logged in users can delete a message board
 * Logged in users can see their message boards
 
 
