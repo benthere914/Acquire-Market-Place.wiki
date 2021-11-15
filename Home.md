@@ -10,4 +10,6 @@
 
 ## [Front-End Routes](https://github.com/benthere914/Acquire-Final-Project/wiki/Front-End-Routes)
 
+## [Wire Frames](https://github.com/benthere914/Acquire-Final-Project/wiki/Wire-Frames)
+
 
