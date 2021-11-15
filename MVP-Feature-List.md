@@ -15,12 +15,14 @@
 * Logged in users can delete their items for sale
 
 # Message Board
+* Logged in users can create a message board
 * Logged in users can see their message boards
+* Logged in users can update their message boards
 * Logged in users can delete their message boards
 
-# Message Board / Messages
-* Logged in users can create a message to another user
-* Logged in users can view incoming messages
+# Messages
+* Logged in users can create a message on a message board
+* Logged in users can view messages on a message board
 * Logged in users can update their sent messages
 * Logged in users can delete their sent messages
 
