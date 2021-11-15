@@ -1,1 +1,9 @@
-Welcome to the Acquire-Final-Project wiki!
+# Welcome to the Acquire-Final-Project wiki!
+
+## [MVP Feature List](https://github.com/benthere914/Acquire-Final-Project/wiki/MVP-Feature-List)
+
+## [User Stories](https://github.com/benthere914/Acquire-Final-Project/wiki/User-Stories)
+
+## [Schema](https://github.com/benthere914/Acquire-Final-Project/wiki/Schema)
+
+
