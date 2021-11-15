@@ -4,7 +4,6 @@
 * Logged in users can log out
 
 # Users
-* Logged in users can add extra data on their user
 * Logged in users can view their user data
 * Logged in users can update their user data
 * Logged in users can delete their account
@@ -19,8 +18,7 @@
 # Message Board
 * Logged in users can create a message board
 * Logged in users can see their message boards
-* Logged in users can update their message boards
-* Logged in users can delete their message boards
+
 
 # Messages
 * Logged in users can create a message on a message board
@@ -31,5 +29,4 @@
 # Search 
 * Any user can search for specific item for sale
 * Logged in users can search for specific messages
-* Logged in users can search for specific users
 
