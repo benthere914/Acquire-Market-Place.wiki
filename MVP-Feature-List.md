@@ -1,11 +1,13 @@
-# Authentication / Users
+# Authentication
 * Logged out users can create an account
 * Logged out users can Log In
+* Logged in users can log out
+
+# Users
+* Logged in users can add extra data on their user
 * Logged in users can view their user data
 * Logged in users can update their user data
-* Logged in users can log out
 * Logged in users can delete their account
-
 
 # Items For Sale
 * Any user can see items for sale
