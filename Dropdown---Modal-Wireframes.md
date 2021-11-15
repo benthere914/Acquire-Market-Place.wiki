@@ -1,4 +1,4 @@
-# Main Dropwown
+# Main Dropdown
 ![Main Dropwown](https://github.com/benthere914/Acquire-Final-Project/blob/main/Acquire%20Wireframes/Main%20Dropdown.png)
 
 # Item Category Dropdown
