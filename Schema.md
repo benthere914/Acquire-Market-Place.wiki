@@ -1,1 +1,1 @@
-![Acquire Schema](https://github.com/benthere914/Acquire-Final-Project/blob/main/Acquire.png)
+![Acquire Schema](https://github.com/benthere914/Acquire-Final-Project/blob/main/Acquire%20Schema.png)
