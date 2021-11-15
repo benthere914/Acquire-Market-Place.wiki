@@ -6,4 +6,6 @@
 
 ## [Schema](https://github.com/benthere914/Acquire-Final-Project/wiki/Schema)
 
+## [Front-End Routes](https://github.com/benthere914/Acquire-Final-Project/wiki/Front-End-Routes)
+
 
