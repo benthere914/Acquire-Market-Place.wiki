@@ -29,5 +29,4 @@
 
 # Search 
 * Any user can search for specific item for sale
-* Logged in users can search for specific messages
 
