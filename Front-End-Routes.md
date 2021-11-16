@@ -10,6 +10,9 @@
 # /items/:itemId
 * item page
 
+# /items/new
+* new item page
+
 # /users/:userId
 * profile page
 
