@@ -1,33 +1,56 @@
 # Users
 ## Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-   * When I'm on the `/signup` page:
-      * I would like to be able to enter my email, username, profile picture URL(optional), password and confirmed password on a clearly laid out form.
-      * I would like the website to log me in upon successful completion of the sign-up form.
-         * So that I can seamlessly access the site's functionality
-   * When I enter invalid data on the sign-up form:
-      * I would like the website to inform me of the validations I failed to pass
-         * So that I can try again
+* As an unregistered and unauthorized user, I want to be able to sign up so I can have an account on the site
+
+* Acceptance Criteria
+   * I am logged out
+   * I have clicked the sign up button from the main dropdown
+   * A form is presented with email, username, profile picture URL(optional), password and confirmed password fields 
+   * There is a button on both password fields that allows me to see the password typed in plain text
+   * I would like the website to log me in upon successful completion of the sign-up form.
+   * I would like the website to inform me of the validations I failed to pass When I enter invalid data on the sign-up form:
+
+
 ## Log in
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-   * When I'm on the `/login` page:
-       * I would like to be able to enter my email and password on a clearly laid out form.
-       * I would like the website to log me in upon successful completion of the log-in form.
-            * So that I can seamlessly access the site's functionality
-   * When I enter invalid data on the log-in form:
-      * I would like the website to inform me of the validations I failed to pass
-          * So that I can try again
+* As a registered and unauthorized user, I want to be able to log in to the website so that I can use the site
+
+* Acceptance Criteria
+   * I am logged out
+   * I have clicked the log in button from the main dropdown
+   * A form is presented with email and password fields
+   * The form logs me in upon successful completion of the log-in form.
+   * When I enter invalid data on the log-in form, it informs me of the validations I failed to pass
+   * There is a button on the password field that allows me to see the password typed in plain text
+     
+
 ## Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear demo user button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-   * When I'm on either the `/signup` or `/login` pages:
-      * I can click on a Demo User button to log me in and allow me access as a normal user.
-         * So that I can test the site's features and functionality without needing to stop and enter credentials.
+* As an unregistered and unauthorized user, I would like login as a Demo user, so that I can use the site without having an account
+
+* Acceptance Criteria
+   * I am logged out
+   * I have clicked the demo button from the main dropdown, sign up, or the log in form
+   * I am redirected to the home splash page
+
+  
 ## Log Out
-* As a logged in user, I want to log out via an easy to find log out button in the main drop down on the navigation bar
-   * While on any page of the site:
-      * I can log out of my account and be redirected to the home page
-         * So that I can easily log out to keep my information secure.
+* As a logged in user, I want to log out so that someone else can log in
+
+* Acceptance Criteria
+   * I am logged in
+   * I have clicked the logout button from the main dropdown
+   * I am redirected to the home splash page
+      
 ## Editing User
+* As a logged in user, I want to edit my user account so that my user data is more accurate
+
+* Acceptance Criteria
+   * I am logged in
+   * I am not the Demo user
+   * I have clicked the Edit User button from the main drop down
+   * I am redirected to the edit user page
+   * There is a button that I click to make the changes
+   * If I have typed in my correct password
+
 * As a logged in user that is not the Demo user, I want a button in the main drop down that allows me to edit my user's data
 * As a logged in user that is not the Demo user, I want a button at the top of my profile page that allows me to edit my user's data
    * I can click edit next to my email, username, icon or password
