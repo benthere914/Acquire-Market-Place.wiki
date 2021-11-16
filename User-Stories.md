@@ -4,11 +4,19 @@
 
 * Acceptance Criteria
    * I am logged out
-   * I have clicked the sign up button from the main dropdown
-   * A form is presented with email, username, profile picture URL(optional), password and confirmed password fields 
-   * There is a button on both password fields that allows me to see the password typed in plain text
-   * I would like the website to log me in upon successful completion of the sign-up form.
-   * I would like the website to inform me of the validations I failed to pass When I enter invalid data on the sign-up form:
+   * I have clicked the sign up button from the main dropdown or the sign up link from the log in page
+      * I am redirected to the sign up page
+         * A link to the log in page
+         * A form is presented with email, username, profile picture URL(optional), password and confirmed password fields 
+         * There is a button on both password fields that allows me to see the password typed in plain text
+         * There is a signup button underneath the form
+         * I fill out the form successfully
+            * I hit enter or click the signup button
+               * My account is created
+               * I am logged in
+         * I fill out the form unsuccessfully
+            * I hit enter or click the signup button
+               * I am informed of the validations I failed
 
 
 ## Log in
@@ -16,11 +24,21 @@
 
 * Acceptance Criteria
    * I am logged out
-   * I have clicked the log in button from the main dropdown
-   * A form is presented with email and password fields
-   * The form logs me in upon successful completion of the log-in form.
-   * When I enter invalid data on the log-in form, it informs me of the validations I failed to pass
-   * There is a button on the password field that allows me to see the password typed in plain text
+   * I have clicked the log in button from the main dropdown or the log in link from the sign up page
+      * I am redirected to the login page
+         * There is a sign up link
+         * A form is presented with email and password fields
+         * There is a button on the password field that allows me to see the password typed in plain text
+         * There is a login button under the form
+         * I fill out the form successfully
+            * I hit enter or click the signup button
+               * My account is created
+               * I am logged in
+         * I fill out the form unsuccessfully
+            * I hit enter or click the signup button
+               * I am informed of the validations I failed
+         
+
      
 
 ## Demo User
@@ -29,7 +47,7 @@
 * Acceptance Criteria
    * I am logged out
    * I have clicked the demo button from the main dropdown, sign up, or the log in form
-   * I am redirected to the home splash page
+      * I am logged in as the demo user
 
   
 ## Log Out
@@ -38,7 +56,7 @@
 * Acceptance Criteria
    * I am logged in
    * I have clicked the logout button from the main dropdown
-   * I am redirected to the home splash page
+      * I am redirected to the home splash page
       
 ## Editing User
 * As a logged in user, I want to edit my user account so that my user data is more accurate
@@ -47,33 +65,59 @@
    * I am logged in
    * I am not the Demo user
    * I have clicked the Edit User button from the main drop down
-   * I am redirected to the edit user page
-   * There is a button that I click to make the changes
-   * If I have typed in my correct password
+      * I am redirected to the edit user page
+         * I am presented with my user data, with an edit button beside each piece of user data
+            * I click one of the edit buttons
+               * I am presented with a form asking for the new data and my password
+               * There is a submit button underneath the form
+               * I fill out the form successfully
+                  * I hit enter or click the submit button
+                     * My user data is updated
+               * I fill out the form unsuccessfully
+                  * I hit enter or click the submit button
+                     * I am informed of the validations I failed
 
-* As a logged in user that is not the Demo user, I want a button in the main drop down that allows me to edit my user's data
-* As a logged in user that is not the Demo user, I want a button at the top of my profile page that allows me to edit my user's data
-   * I can click edit next to my email, username, icon or password
-      * I can type the new data that I want my selection changed to
-      * I can type my password to verify that I am still me
-      * I can hit enter or click the submit button to submit the form
-         * When I enter invalid data:
-            * I would like the website to inform me of the validations I failed to pass
-               * So that I can try again
+
+
 ## Delete User
-* As a logged in user that is not the Demo user, I want a button at the bottom of the edit user modal that allows me to delete my users account
-   * When I click the delete user button, I want another modal to pop up as a warning
-      * I want to type my password to verify that I am still me
-         * I want to click the confirm delete button to confirm that I do want to delete my account
-            * When I enter invalid data:
-               * I would like the website to inform me of the validations I failed to pass
-                  * So that I can try again
-            * When I enter valid data:
-               * I want to be redirected to the home page
+* As a logged in user, I want to delete my account so that I can no longer log in
+
+* Acceptance Criteria
+   * I am logged in user
+   * I am not the Demo user
+   * I have clicked the Edit User button from the main drop down
+      * I am redirected to the edit user page
+         * At the bottom of the page, I am presented with a delete account button
+            * I click the button
+               * I am presented with warning modal popup 
+               * there is an input box asking for my password
+               * there is a delete account button underneath the input box
+                  * I type the correct password
+                     * I hit enter or click the delete account button
+                        * My user is deleted
+                  * I type the incorrect password
+                     * I hit enter or click the delete account button
+                        * I am informed of the validations I failed
+   
 
 ## View User data
-* As a logged in user, I want a button in the main drop down that allows me to view my profile
+* As a logged in user, I want to view my user data, so that I can see what data is on my account
+
+* Acceptance Criteria
+   * I am logged in
+   * I click on the my profile button 
+      * I am redirected to my user's profile
+   * I click on the edit account from the main drop down
+      * I am redirected to the edit user page
+
 * As any user, when I click on a user, I want to view that user's profile
+
+* Acceptance Criteria
+   * I click on a product card
+      * I am redirected to the product page
+      * I am presented with a button that has the seller's name and photo on it
+      * I click on the seller button
+         * I am redirected to the sellers profile page
 
 
 # Items
