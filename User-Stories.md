@@ -1,6 +1,6 @@
 # Users
 ## Sign Up
-* As an unregistered and unauthorized user, I want to be able to sign up so I can have an account on the site
+### As an unregistered and unauthorized user, I want to be able to sign up so I can have an account on the site
 
 * Acceptance Criteria
    * I am logged out
@@ -20,7 +20,7 @@
 
 
 ## Log in
-* As a registered and unauthorized user, I want to be able to log in to the website so that I can use the site
+### As a registered and unauthorized user, I want to be able to log in to the website so that I can use the site
 
 * Acceptance Criteria
    * I am logged out
@@ -33,7 +33,7 @@
          * I fill out the form successfully
             * I hit enter or click the signup button
                * My account is created
-               * I am logged in
+                  * I am logged in
          * I fill out the form unsuccessfully
             * I hit enter or click the signup button
                * I am informed of the validations I failed
@@ -42,7 +42,7 @@
      
 
 ## Demo User
-* As an unregistered and unauthorized user, I would like login as a Demo user, so that I can use the site without having an account
+### As an unregistered and unauthorized user, I would like login as a Demo user, so that I can use the site without having an account
 
 * Acceptance Criteria
    * I am logged out
@@ -51,7 +51,7 @@
 
   
 ## Log Out
-* As a logged in user, I want to log out so that someone else can log in
+### As a logged in user, I want to log out so that someone else can log in
 
 * Acceptance Criteria
    * I am logged in
@@ -59,7 +59,7 @@
       * I am redirected to the home splash page
       
 ## Editing User
-* As a logged in user, I want to edit my user account so that my user data is more accurate
+### As a logged in user, I want to edit my user account so that my user data is more accurate
 
 * Acceptance Criteria
    * I am logged in
@@ -80,7 +80,7 @@
 
 
 ## Delete User
-* As a logged in user, I want to delete my account so that I can no longer log in
+### As a logged in user, I want to delete my account so that I can no longer log in
 
 * Acceptance Criteria
    * I am logged in user
@@ -101,7 +101,7 @@
    
 
 ## View User data
-* As a logged in user, I want to view my user data, so that I can see what data is on my account
+### As a logged in user, I want to view my user data, so that I can see what data is on my account
 
 * Acceptance Criteria
    * I am logged in
@@ -110,130 +110,227 @@
    * I click on the edit account from the main drop down
       * I am redirected to the edit user page
 
-* As any user, when I click on a user, I want to view that user's profile
+### As any user, when I click on a user, I want to view that user's profile
 
 * Acceptance Criteria
    * I click on a product card
       * I am redirected to the product page
-      * I am presented with a button that has the seller's name and photo on it
-      * I click on the seller button
-         * I am redirected to the sellers profile page
+         * There is a button that has the seller's name and photo on it
+         * I click on the seller button
+            * I am redirected to the sellers profile page
 
 
 # Items
 
 ## view items
-* As any user, when I am on the homepage, search results page, or a profile page I want to see a product card
-* when I click on the card, I want to be redirected to the products page
+### As any user, I want to see the items available for sale, so that I can find what I want to buy
+
+* Acceptance Criteria
+   * I am on the homepage, the search results page or a profile page
+      * There is a product card
+      * I click on the product card
+         * I am redirected to product page
+
 
 ## Create new Item
-* As a logged in user, I want a button in the main drop down that redirects me to a create new listing page
-   * I want a form on the left side that takes in the data for the new item for sale
-      * title
-      * price
-      * category
-      * condition
-      * description
-      * photo URL 
-   * I want a button under the form that I will click when I have filled out the form
-      * When I enter invalid data:
-         * I would like the website to inform me of the validations I failed to pass
-            * So that I can try again
-      * When I enter valid data:
-         * I want the website to redirect me to the new product page
+### As a logged in user, I want to list an item for sale, so that others can see what I have for sale
+
+* Acceptance Criteria
+   * I am logged in
+   * I click the create new listing button in the main dropdown
+      * I am redirected to a create new listing page
+         * I am presented with a form on the left side
+         * The form has a title field
+         * The form has a price field
+         * The form has a category field
+         * The form has a condition field
+         * The form has a description field
+         * The form has a photo URL field
+         * There is a button under the form 
+         * I fill out the form successfully
+            * I hit enter or click the submit button
+               * The product is listed for sale
+               * I am redirected to product page
+         * I fill out the form unsuccessfully
+            * I hit enter or click the submit button
+               * I am informed of the validations I failed
+
+
 
 ## update item for sale
-* As a logged in user, I want a button on my products card and on the products page, that allows me to edit the product for sale
-   * I want a filled out form on the left side that takes in the data for the item for sale
-      * title
-      * price
-      * category
-      * condition
-      * description
-      * photo URL 
-   * I want a button under the form that I will click when I have filled out the form
-      * When I enter invalid data:
-         * I would like the website to inform me of the validations I failed to pass
-            * So that I can try again
-      * When I enter valid data:
-         * I want the website to redirect me to the new product page
+### As a logged in user, I want to edit a product that I have for sale, so that the product is always up to date
+
+
+* Acceptance Criteria
+   * I am logged in
+   * I am on the homepage, the search results page or a profile page
+      * There is a product card
+      * I click on the product card
+         * I am redirected to product page
+            * I am the seller of the product
+            * There is a edit product button
+            * There is a delete product button
+               * I Click the edit product button
+                  * I am redirected to a edit listing page
+                     * I am presented with a form on the left side
+                     * The form is already filled out
+                     * The form has a title field
+                     * The form has a price field
+                     * The form has a category field
+                     * The form has a condition field
+                     * The form has a description field
+                     * The form has a photo URL field
+                    * There is a button under the form 
+                     * I fill out the form successfully
+                        * I hit enter or click the submit button
+                           * The product is updated
+                           * I am redirected to product page
+                     * I fill out the form unsuccessfully
+                        * I hit enter or click the submit button
+                           * I am informed of the validations I failed
 
 ## delete item for sale
-* As a logged in user, I want a button on my products page, that allows me to delete the product for sale
-   * When I click the delete item button, I want another modal to pop up as a warning
-      * I want to type my password to verify that I am still me
-         * I want to click the confirm delete button to confirm that I do want to delete my account
-            * When I enter invalid data:
-               * I would like the website to inform me of the validations I failed to pass
-                  * So that I can try again
-            * When I enter valid data:
-               * I want to be redirected to the home page
+### As a logged in user, I want to delete a product that I have listed for sale, so that others no longer see it available to buy
+
+* Acceptance Criteria
+   * I am logged in
+   * I am on the homepage, the search results page or a profile page
+      * There is a product card
+      * I click on the product card
+         * I am redirected to product page
+            * I am the seller of the product
+            * There is a edit product button
+            * There is a delete product button
+               * I Click the delete product button
+                  * I am presented with warning modal popup 
+                  * there is an input box asking for my password
+                  * there is a delete account button underneath the input box
+                     * I type the correct password
+                        * I hit enter or click the delete account button
+                           * My user is deleted
+                     * I type the incorrect password
+                        * I hit enter or click the delete account button
+                           * I am informed of the validations I failed
 
 # Message Board
 
 ## view message boards
-* As a logged in user, I want a button on my profile page and a button in the main drop down that redirects me to my messages page
-   * On this page, I want to see the message boards on the left
+### As a logged in user, I want to see my message boards so that I can see who I've been messaging
+
+* Acceptance Criteria
+   * I am logged in
+   * I click the my profile button in the main dropdown
+      * there is a messages button
+      * I click the button
+         * I am redirected to my messages page
+            * There is a list of the message boards on the left
+   * I click the messages button in the main dropdown
+      * I am redirected to my messages page
+         * There is a list of the messages boards on the left
+   
+
       
 ## create message board
-* As a logged in user, I want a button on a profile page and a button on a product page (not mine) that allows me to create a new message board
+### As a logged in user, I want to create a message board, so that I can send messages to another user
+
+* Acceptance Criteria
+   * I am logged in
+   * I am on a profile page (not mine) or a product page (not mine)
+      * There is a message button
+      * I click the button
+         * A new message board is created
+         * I am redirected to my messages with the new message board selected
 
 ## delete message board
-* As a logged in user, when I go to another page, from a message board, with no messages I want the message board to be removed
+### As a logged in user, I want to delete a message board so that I don't have unwanted conversations
+
+
+* Acceptance Criteria
+   * I am logged in
+   * I am on my messages page
+      * I have a message board selected
+      * The message board has no messages
+      * I click away
+         * The Message board is deleted
 
 # Messages
 ## view messages
-* As a logged in user, I want a button on my profile page and in the main drop down that redirects me to my messages page
-   * On this page, I want to see the message boards on the left
-      * When I click on a message board, I can see the messages in that message board
-* As a logged in user, I want a button on a product page (not owned by me) that redirects me to my messages page to the inside of a message board
-      * I can see the messages in that message board
+### As a logged in user, I want to view my messages
+
+* Acceptance Criteria
+   * I am logged in
+   * I am on my messages page
+   * I have a message board selected
+
+
 
 ## create message
-* As a logged in user, I want a button on my profile page and in the main drop down that redirects me to my messages page
-   * On this page, I want to see the message boards on the left
-      * When I click on a message board, I enter that message board
-         * When I type a message and either press enter or click the submit button, it creates a new message in that message board
+### As a logged in user, I want to send a new message
 
-* As a logged in user, I want a button on a product page (not owned by me) that redirects me to my messages page to the inside of a message board
-      * When I type a message and either press enter or click the submit button, it creates a new message in that message board
+* Acceptance Criteria
+   * I am logged in
+   * I am on my messages page
+   * I have a message board selected
+      * There is an input text box at the bottom
+         * There is a submit button to the right of the input text box
+         * I type out a message
+            * I hit enter or click the submit button
+               * A message is created and added to the message board
+   
+            
+
 
 ## update message
-* As a logged in user, I want a button on my profile page and in the main drop down that redirects me to my messages page
-   * On this page, I want to see the message boards on the left
-      * When I click on a message board, I enter that message board
-         * I want a edit msg button next to the messages that are mine
-            * when I click that button, I want that message to change to an input box with the message auto-filled in and I want a submit button added
-               * when I hit enter or click the submit button, I want the message converted back to a text from an input, removed the submit button and 
-                 updated the msg
+### As a logged in user, I want to edit my sent message, so that I can correctly say what I intend to say
 
-* As a logged in user, I want a button on a product page (not owned by me) that redirects me to my messages page to the inside of a message board
-      * I want a edit msg button next to the messages that are mine
-            * when I click that button, I want that message to change to an input box with the message auto-filled in and I want a submit button added
-               * when I hit enter or click the submit button, I want the message converted back to a text from an input, removed the submit button and 
-                 updated the msg
+* Acceptance Criteria
+   * I am logged in
+   * I am on my messages page
+   * I have a message board selected
+   * Next to my messages that I have sent there is an edit message button
+   * I click that button
+      * My message text converts to an input box with the text in the input box
+      * There is a submit button
+      * I hit enter or click the submit button
+         * My message is updated
+         * The input box is converted back to text
+         * The submit button is removed
+
 
 
 ## delete message
-* As a logged in user, I want a button on my profile page and in the main drop down that redirects me to my messages page
-   * On this page, I want to see the message boards on the left
-      * When I click on a message board, I enter that message board
-         * I want a delete msg button next to the messages that are mine
-            * when I click that button, I want that message be deleted
+### As a logged in user, I want to delete my messages, so that I can remove a message from a message board
 
-* As a logged in user, I want a button on a product page (not owned by me) that redirects me to my messages page to the inside of a message board
-      * I want a delete msg button next to the messages that are mine
-            * when I click that button, I want that message be deleted
+* Acceptance Criteria
+   * I am logged in
+      * I am on my messages page
+      * I have a message board selected
+      * Next to my messages that I have sent there is an edit message button
+      * I click that button
+         * My message is deleted 
+         * My message is removed from the message board
+
 
 # search
 
 ## search items for sale
-* I want a search bar at the top of the page, between the home icon and the main dropdown button
-* I want a dropdown to the left of the search bar that shows all the categories available
-   * when I click on one of the categories, I want to be redirected to a search results page with every item being the selected category
-* I want a dropdown to the left of the search bar that shows all the categories available, along with the option 'All categories'
-   * When I either hit enter or click the search button, if I have anything in the search bar I want to be redirected to a search results page with every 
-     page matching both, the category selected and the search query typed
+### I want to search for available products so that I can see what is available for sale
+
+* Acceptance Criteria
+   * There is a categories button
+   * There is a input box
+   * There is a dropdown menu
+   * There is a search button
+   * I click the categories button
+      * I am presented with a dropdown
+      * The dropdown has a link for all the different categories
+      * I click a category link
+         * I am redirected to the search results page
+   * I choose a category from the dropdown
+      * I type a search query
+         * I hit enter or click the search button
+            * I am redirected to the search results page
+
 
 
 
