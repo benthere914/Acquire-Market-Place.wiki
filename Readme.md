@@ -1,13 +1,6 @@
 # Acquire
 
 ## By Benjamin Rose
-
-## Table of contents
-   * Acquire at a glance
-   * Application Architexture & Technologies Used
-   * Frontend Overview
-   * Backend Overview
-   * Conclusion & Next Steps
   
 # Acquire At A Glance
 Acquire is a fullstack app that allows the user to find items for sale, list items for sale and message other users who the user is interested in doing business with.
