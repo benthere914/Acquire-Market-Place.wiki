@@ -1,12 +1,11 @@
 # Acquire
-
-## By Benjamin Rose
+By Benjamin Rose
   
-# Acquire At A Glance
+## Acquire At A Glance
 Acquire is a fullstack app that allows the user to find items for sale, list items for sale and message other users who the user is interested in doing business with.
  
 
-# Application Architexture
+## Application Architexture
 As mentioned before, Acquire is a fullstack application.
    * Backend Server - Python Flask
    * Database - SQLAlchemy
@@ -16,30 +15,30 @@ As mentioned before, Acquire is a fullstack application.
 ![image](https://user-images.githubusercontent.com/8016326/142907347-cd44b06d-6814-439f-851b-608bf30c9471.png)
 
 
-# Frontend Overview
-## React
+## Frontend Overview
+### React
 
 Acquire utilized react for its frontend, making use of props, hooks and countless other technologies provided by react. React allowed the process of creating the site to be much more efficient.
 
-## Redux 
+### Redux 
 
 Acquire utilized redux for its state management on the frontend, making use of reducers, action creators, and custom thunks. Redux made the majority of all API calls to the backend, and stored all major, immediately needed data. 
 
-# Backend Overview
+## Backend Overview
 
-## Flask 
+### Flask 
 The Flask server was chosen for ease of use with a supported ORM. The Flask server consists of different routes that perform CRUD operations to the database.
 
-## Postgresql 
+### Postgresql 
 Postgresql was chosen as the SQL language and is managed by SQLAlchemy and Alembic.
 
-## Seed Data
+### Seed Data
 Taking advantage of Alembic, The database was seeded with both custom data and data generated via a Faker package.
 
 
-# Styling
+## Styling
 
-## CSS 
+### CSS 
 Custom CSS was used for the styling of this project. 
 Properties used frequently:
    * Position
@@ -52,7 +51,7 @@ Properties used frequently:
    * custom scroll bars
    * animations and effects
 
-# Conclusion and Next Steps
+## Conclusion and Next Steps
 
 Acquire was a blast to create and I look forward to managing it in the future.
 There are some features that I plan on implementing in the future 
