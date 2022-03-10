@@ -1,4 +1,4 @@
-# Welcome to the Acquire-Final-Project wiki!
+# Welcome to the Acquire wiki!
 
 ## [MVP Feature List](https://github.com/benthere914/Acquire-Final-Project/wiki/MVP-Feature-List)
 
